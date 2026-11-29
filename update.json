@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.43",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.43/DZ5-1.0.0.43.zip",
-                   "sha256":  "0CCDE056973A8E629DD76C62191F570F9826936CB1D36D558FEA48186D8E16D1",
-                   "notes":  "1.0.0.43：彩虹點擊畫面的通用文字偵測可以記住以前只出現一次的誤判（固定背景、重複的技能特效），相同的東西不再當成點擊畫面；只出現一次的誤判錄影不保存（截圖照留）。誤判記憶檔不隨更新包發布。",
+                   "version":  "1.0.0.45",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.45/DZ5-1.0.0.45.zip",
+                   "sha256":  "9D1B0F33D8EAB268EE4299889B31FD49C35409B54BC3CD0ED216EFE1AB95535D",
+                   "notes":  "通用文字偵測換成第二輪重訓模型：大幅減少道具欄、黑暗地圖等誤判，真題面板認得更穩（1.0.0.44 未發布，直接到 1.0.0.45）",
                    "mandatory":  false
                }
 }
