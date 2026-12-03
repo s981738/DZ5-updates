@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.46",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.46/DZ5-1.0.0.46.zip",
-                   "sha256":  "193796692EA88B31ACBE6A16D402586250A0F7CC775E60B8815A6DFF3060CCB9",
-                   "notes":  "彩虹題同一回合答錯後的題目縮短連拍（約 4.8 秒、45 張），讓一回合來得及多答一題；第一題與其他題型不變",
+                   "version":  "1.0.0.48",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.48/DZ5-1.0.0.48.zip",
+                   "sha256":  "7FEB9EB2CD6E74E14DF87D3010FCED5F86603F5AACD00866A94BB4E044734CAA",
+                   "notes":  "1.0.0.48：誤補點防護（弱回合試點／封鎖與累計清除）、弱分數通用文字第二次確認才錄影與 Stage1_FirstSeen 存圖上限、彩虹題階段繼承與送出前相容檢查、誤判短連拍與全程讀空防護、本機視窗後台偵測（含黑畫面退回）、NVENC 省流量 VBR 1150k/750k 與 CQ 24/28 檔位",
                    "mandatory":  false
                }
 }
