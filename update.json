@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.48",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.48/DZ5-1.0.0.48.zip",
-                   "sha256":  "7FEB9EB2CD6E74E14DF87D3010FCED5F86603F5AACD00866A94BB4E044734CAA",
-                   "notes":  "1.0.0.48：誤補點防護（弱回合試點／封鎖與累計清除）、弱分數通用文字第二次確認才錄影與 Stage1_FirstSeen 存圖上限、彩虹題階段繼承與送出前相容檢查、誤判短連拍與全程讀空防護、本機視窗後台偵測（含黑畫面退回）、NVENC 省流量 VBR 1150k/750k 與 CQ 24/28 檔位",
+                   "version":  "1.0.0.49",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.49/DZ5-1.0.0.49.zip",
+                   "sha256":  "FF567F53F1D0F931B95D4DF3CA218FF274B2B0EC9B6F954D068EF079EAC3E0DC",
+                   "notes":  "1.0.0.49：優化 NVENC 省流量 VBR 1150k/750k 編碼畫質（開啟 -spatial-aq 1、-aq-strength 8、-rc-lookahead 16、GOP 放寬為 5 秒 -g 120），同體積下文字與動態場景清晰度顯著提升（手動與自動錄影同步生效）",
                    "mandatory":  false
                }
 }
