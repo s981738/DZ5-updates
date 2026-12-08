@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.50",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.50/DZ5-1.0.0.50.zip",
-                   "sha256":  "9C9001A2BF1600CEE77A10DE2E51BC7FC233EA95A8BE4D358321839F74987DC9",
-                   "notes":  "新增 MapleLink v0.6.4 斷線自動重登（含遊戲開著自動點帳號＋↻刷一次性密碼、3 秒快速偵測、選角防搶登＋滑鼠 20 秒冷卻）；新增 MKS 配置與下線時段自動同步；簡化 VNC 為單一共用連線；整合 VM 效能即時監測與 mksSandbox 自動高優先權；內建 18 張細部欄位圖解新手使用說明書。",
+                   "version":  "1.0.0.51",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.51/DZ5-1.0.0.51.zip",
+                   "sha256":  "3CE52789F6927D1AE42B0CAA5FEE559BD3026D8CA6198B162E397239E0F4773A",
+                   "notes":  "修復 MapleLink 喚起後誤判自動輸入開關導致未點擊 ↻ 重新整理按鈕的問題；新增遊戲斷線／連線不穩定提示彈窗自動按 Enter 關閉；強化伺服器選單三重特徵防誤判（避免打怪中誤點畫面）；修復 32-bit DZ5 效能監測因 WOW64 重導讀不到 nvidia-smi 獨立顯卡數據的問題。",
                    "mandatory":  false
                }
 }
