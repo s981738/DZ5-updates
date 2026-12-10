@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.51",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.51/DZ5-1.0.0.51.zip",
-                   "sha256":  "3CE52789F6927D1AE42B0CAA5FEE559BD3026D8CA6198B162E397239E0F4773A",
-                   "notes":  "修復 MapleLink 喚起後誤判自動輸入開關導致未點擊 ↻ 重新整理按鈕的問題；新增遊戲斷線／連線不穩定提示彈窗自動按 Enter 關閉；強化伺服器選單三重特徵防誤判（避免打怪中誤點畫面）；修復 32-bit DZ5 效能監測因 WOW64 重導讀不到 nvidia-smi 獨立顯卡數據的問題。",
+                   "version":  "1.0.0.52",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.52/DZ5-1.0.0.52.zip",
+                   "sha256":  "13B3A9B926DB87F38B0C141C53AC40C78DA10655565D7E9EB9C05ABF0448C024",
+                   "notes":  "1. 新增實驗區「主機 MapleLink 後台取碼 ➜ VNC Ctrl+V 直接貼上帳密登入」與虛擬機遊戲未開時自動點擊「▶ 免登入啟動遊戲」全自動閉環（含 8 秒防重複冷卻、10 秒失敗冷卻與自動切回原前景視窗）。2. 新增底部遊戲 HUD（HP/MP 血條與最底快捷列）防誤判過濾。3. 修正「自動登入」分頁底部截斷，新增切換分頁自動拉長視窗。4. 優化 local_solve.py 誤判記憶即時比對（GPU F.conv2d 快 21.9 倍、CPU Torch FFT 快 6.6 倍），掛機掃描吞吐倍增。",
                    "mandatory":  false
                }
 }
