@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.52",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.52/DZ5-1.0.0.52.zip",
-                   "sha256":  "13B3A9B926DB87F38B0C141C53AC40C78DA10655565D7E9EB9C05ABF0448C024",
-                   "notes":  "1. 新增實驗區「主機 MapleLink 後台取碼 ➜ VNC Ctrl+V 直接貼上帳密登入」與虛擬機遊戲未開時自動點擊「▶ 免登入啟動遊戲」全自動閉環（含 8 秒防重複冷卻、10 秒失敗冷卻與自動切回原前景視窗）。2. 新增底部遊戲 HUD（HP/MP 血條與最底快捷列）防誤判過濾。3. 修正「自動登入」分頁底部截斷，新增切換分頁自動拉長視窗。4. 優化 local_solve.py 誤判記憶即時比對（GPU F.conv2d 快 21.9 倍、CPU Torch FFT 快 6.6 倍），掛機掃描吞吐倍增。",
+                   "version":  "1.0.0.53",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.53/DZ5-1.0.0.53.zip",
+                   "sha256":  "C8E3D48DE935785ACD53D5647B9387A8607EE5D8277B784AA9A752E519AB8F77",
+                   "notes":  "1. 實驗區跨機模式停用虛擬機內 DetectMapleLinkMain／DetectMapleLinkLogin 判定並補上狀態機雙重防線，徹底杜絕遊戲內橘色特效誤觸右緣點擊，同時節省每圈掃描開銷。2. 同步收錄最新 910 張高速通用文字誤判記憶（支援 GPU 增量快取與即時加速比對）。",
                    "mandatory":  false
                }
 }
