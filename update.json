@@ -1,12 +1,12 @@
 {
-    "projectName":  "DZ5",
-    "packageType":  "zip",
-    "mainExe":  "DZ5.exe",
-    "stable":  {
-                   "version":  "1.0.0.53",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.53/DZ5-1.0.0.53.zip",
-                   "sha256":  "C8E3D48DE935785ACD53D5647B9387A8607EE5D8277B784AA9A752E519AB8F77",
-                   "notes":  "1. 實驗區跨機模式停用虛擬機內 DetectMapleLinkMain／DetectMapleLinkLogin 判定並補上狀態機雙重防線，徹底杜絕遊戲內橘色特效誤觸右緣點擊，同時節省每圈掃描開銷。2. 同步收錄最新 910 張高速通用文字誤判記憶（支援 GPU 增量快取與即時加速比對）。",
-                   "mandatory":  false
-               }
+  "projectName": "DZ5",
+  "packageType": "zip",
+  "mainExe": "DZ5.exe",
+  "stable": {
+    "version": "1.0.0.54",
+    "downloadUrl": "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.54/DZ5-1.0.0.54.zip",
+    "sha256": "3DDA4EA9AAF7EAE46C7BCB1D6E0E22656F50DCA79A99A57614200875E39F4C0F",
+    "notes": "改善雙路錄影補幀與穩定性，調整自動登入分頁、大字體排版、停用按鈕對比及餘額提示。",
+    "mandatory": false
+  }
 }
