@@ -3,10 +3,10 @@
   "packageType": "zip",
   "mainExe": "DZ5.exe",
   "stable": {
-    "version": "1.0.0.55",
-    "downloadUrl": "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.55/DZ5-1.0.0.55.zip",
-    "sha256": "87C8F4981A50B9BD8EBD9E810D62E10AB892447C8A9E848AEF6A409930C7065C",
-    "notes": "隱私修正：手機推播預設關閉，移除並停用舊共用頻道，保留自訂頻道。請停止使用舊頻道，並同步更新手機橋接 App。測試資料已改用虛構值。",
+    "version": "1.0.0.56",
+    "downloadUrl": "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.56/DZ5-1.0.0.56.zip",
+    "sha256": "EF16AD2E0ACE94D3927E75E92DB2D52D3CC1CA2B6C77C2C1A883A098D6231E52",
+    "notes": "新增「僅登入（手動選服）」。登入已選帳號後停在選擇畫面，由使用者自行選伺服器、頻道與角色。手動進圖後恢復原有斷線重登。",
     "mandatory": false
   }
 }
