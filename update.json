@@ -3,10 +3,10 @@
   "packageType": "zip",
   "mainExe": "DZ5.exe",
   "stable": {
-    "version": "1.0.0.54",
-    "downloadUrl": "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.54/DZ5-1.0.0.54.zip",
-    "sha256": "3DDA4EA9AAF7EAE46C7BCB1D6E0E22656F50DCA79A99A57614200875E39F4C0F",
-    "notes": "改善雙路錄影補幀與穩定性，調整自動登入分頁、大字體排版、停用按鈕對比及餘額提示。",
+    "version": "1.0.0.55",
+    "downloadUrl": "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.55/DZ5-1.0.0.55.zip",
+    "sha256": "87C8F4981A50B9BD8EBD9E810D62E10AB892447C8A9E848AEF6A409930C7065C",
+    "notes": "隱私修正：手機推播預設關閉，移除並停用舊共用頻道，保留自訂頻道。請停止使用舊頻道，並同步更新手機橋接 App。測試資料已改用虛構值。",
     "mandatory": false
   }
 }
