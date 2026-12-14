@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.57",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.57/DZ5-1.0.0.57.zip",
-                   "sha256":  "F7DC03E1D03E71A0645544705F17FA717541A03ADF8695B2105C76DBD7136854",
-                   "notes":  "DZ5 1.0.0.57",
+                   "version":  "1.0.0.58",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.58/DZ5-1.0.0.58.zip",
+                   "sha256":  "64EBDBD2B7BEC92A779923836AA31E996C155F35C398E5157387C78C2FE918FF",
+                   "notes":  "修正 VNC 虛擬機小幫手重複探測洗版、修正 MKS 伺服器同步優先順序、新增蘑菇錄影完成後背景自動預覽分析、更新通用文字誤判記憶至 1129 筆",
                    "mandatory":  false
                }
 }
