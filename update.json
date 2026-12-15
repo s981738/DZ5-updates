@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.58",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.58/DZ5-1.0.0.58.zip",
-                   "sha256":  "64EBDBD2B7BEC92A779923836AA31E996C155F35C398E5157387C78C2FE918FF",
-                   "notes":  "修正 VNC 虛擬機小幫手重複探測洗版、修正 MKS 伺服器同步優先順序、新增蘑菇錄影完成後背景自動預覽分析、更新通用文字誤判記憶至 1129 筆",
+                   "version":  "1.0.0.59",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.59/DZ5-1.0.0.59.zip",
+                   "sha256":  "3776BD87FCC662C240A67166ED9102120104F446DEBE230AFD7D4745BB3441F8",
+                   "notes":  "介面、日誌與說明書 MKS 文字全面改為「腳本」、調整主視窗分頁排版為「連線與自動登入」與「監控與作答」",
                    "mandatory":  false
                }
 }
