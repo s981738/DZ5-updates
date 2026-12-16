@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.60",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.60/DZ5-1.0.0.60.zip",
-                   "sha256":  "37F6C6306A032009278DFDF5ABBD7861F31D89A29C159DED894CDF4B291C1D56",
-                   "notes":  "VNC 模式自動略過無效的主機桌面蘑菇觀測（專心走錄影後背景分析）、修正蘑菇安全門檻未通過時誤覆蓋主追蹤器共識解的 Bug",
+                   "version":  "1.0.0.61",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.61/DZ5-1.0.0.61.zip",
+                   "sha256":  "2F0E22767B128BA0B119B4B3700739F2C8B391F0DE1955409982AC3CE64D4BED",
+                   "notes":  "優化蘑菇 CNN_NMS_DISTANCE=28.0 並收緊安全門檻防誤覆蓋規則、支援 3/9 通道自動推論相容",
                    "mandatory":  false
                }
 }
