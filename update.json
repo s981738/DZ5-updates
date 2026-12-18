@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.61",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.61/DZ5-1.0.0.61.zip",
-                   "sha256":  "2F0E22767B128BA0B119B4B3700739F2C8B391F0DE1955409982AC3CE64D4BED",
-                   "notes":  "優化蘑菇 CNN_NMS_DISTANCE=28.0 並收緊安全門檻防誤覆蓋規則、支援 3/9 通道自動推論相容",
+                   "version":  "1.0.0.62",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.62/DZ5-1.0.0.62.zip",
+                   "sha256":  "9F470A403E7317C255FC7EEA82ED42A6901BDAA3BBD8942A5347987282DA6FE0",
+                   "notes":  "將階段一彩虹逾時自動補點與階段二文字自動輸入拆為獨立開關、新增斷線彈窗與 Beanfun 保活失敗防洗版、手動觸發登入優先執行不被誤判回合鎖住",
                    "mandatory":  false
                }
 }
