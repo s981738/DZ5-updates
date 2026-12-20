@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.63",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.63/DZ5-1.0.0.63.zip",
-                   "sha256":  "8BF19E7026E8F20E71A873E5D820DC0D857219026FE0F905EDDFF2120C7F0B8F",
-                   "notes":  "新增跨網端對端加密一次性帳密共享（AES-256-GCM＋一次配對永久有效＋60秒過期＋指定電腦過濾）、啟動與無題目待機自動清空目前題目預覽",
+                   "version":  "1.0.0.64",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.64/DZ5-1.0.0.64.zip",
+                   "sha256":  "3B0EBFC1C04C9A484B8BA7ACD503302DDEEF7BEDB5F919F501D23E951990EC30",
+                   "notes":  "修復開啟跨網加密共享帳密後重開 DZ5 的啟動閃退（LoadConfigToUI 載入保護與錄影選單 null 防呆）；一鍵更新誤判記憶腳本提示全面改為繁體中文。",
                    "mandatory":  false
                }
 }
