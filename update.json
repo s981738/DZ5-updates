@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.65",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.65/DZ5-1.0.0.65.zip",
-                   "sha256":  "22A0C0839F6D88BFA0EB1D8CAFE33371CF944F10F7F2EA34D1A64CD781FF2B7D",
-                   "notes":  "一次性帳密接力加入 Windows Raw Input 背景鍵盤監聽（跨提權視窗、楓之谷與 VMware 貼完帳號自動切換密碼，本機與跨網加密共享接收端皆適用）；Beanfun QR 登入失敗時顯示伺服器實際錯誤摘要並存檔診斷。",
+                   "version":  "1.0.0.66",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.66/DZ5-1.0.0.66.zip",
+                   "sha256":  "C7C28DEB89719AE406EE5F4F5BA925FC870A29D555B1D8E24E1239C57356E886",
+                   "notes":  "蘑菇測謊期間 VNC 自動切換局部 ROI 擷取（面積縮減約 78%），錄影結束自動恢復全畫面，以提升高速交叉時的實幀率與追蹤穩定度。",
                    "mandatory":  false
                }
 }
