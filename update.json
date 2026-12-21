@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.66",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.66/DZ5-1.0.0.66.zip",
-                   "sha256":  "C7C28DEB89719AE406EE5F4F5BA925FC870A29D555B1D8E24E1239C57356E886",
-                   "notes":  "蘑菇測謊期間 VNC 自動切換局部 ROI 擷取（面積縮減約 78%），錄影結束自動恢復全畫面，以提升高速交叉時的實幀率與追蹤穩定度。",
+                   "version":  "1.0.0.67",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.67/DZ5-1.0.0.67.zip",
+                   "sha256":  "33C9318871BC6DD0213DAEB7FEF70007D9D09027B3A5D528C309BEF00384D649",
+                   "notes":  "新增跨網端對端加密「共享 Beanfun 登入態」：本機 QR 登入成功時自動加密同步給指定電腦，並提供「同步登入態」手動按鈕，讓授權電腦免重掃 QR 即可直接選帳號、取碼與自動斷線重登。",
                    "mandatory":  false
                }
 }
