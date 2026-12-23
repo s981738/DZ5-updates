@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.67",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.67/DZ5-1.0.0.67.zip",
-                   "sha256":  "33C9318871BC6DD0213DAEB7FEF70007D9D09027B3A5D528C309BEF00384D649",
-                   "notes":  "新增跨網端對端加密「共享 Beanfun 登入態」：本機 QR 登入成功時自動加密同步給指定電腦，並提供「同步登入態」手動按鈕，讓授權電腦免重掃 QR 即可直接選帳號、取碼與自動斷線重登。",
+                   "version":  "1.0.0.68",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.68/DZ5-1.0.0.68.zip",
+                   "sha256":  "FE07C1B6752C08654372F1E90F5D6C42E44FAE93B5B36B9433AC3F88F6890533",
+                   "notes":  "蘑菇測謊自動錄影改為局部 ROI（640×480）高幀率（30 FPS）錄製，檔案體積縮減約 70% 且原生相容 Observe-MushroomStage.py 離線 4 輪分析。",
                    "mandatory":  false
                }
 }
