@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.69",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.69/DZ5-1.0.0.69.zip",
-                   "sha256":  "2CE65024A4DC081DB2866F1E11A42B789603F417696DDFA096072E3389B34775",
-                   "notes":  "修正蘑菇局部 ROI 錄影改以畫面正中央 640x480 裁切（同步 VNC ROI），並鎖定原裁切解析度不加黑邊放大",
+                   "version":  "1.0.0.70",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.70/DZ5-1.0.0.70.zip",
+                   "sha256":  "F7C246249BF8C50C4BB7E0C331D048E107C9A4010A696656DB2D11A9B0A07C5B",
+                   "notes":  "兩段式 Ctrl+V 接力強化自動全選覆蓋與覆蓋診斷紀錄",
                    "mandatory":  false
                }
 }
