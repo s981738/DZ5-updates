@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.73",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.73/DZ5-1.0.0.73.zip",
-                   "sha256":  "60B4EE6096AA6C51841893B41A025A97AB6492AD493F584F4B7D42FC194B9091",
-                   "notes":  "新增活動 UI 並排重複按鈕排除規則（逐列去均值水平自相關，杜絕訓練日誌雙按鈕誤觸發連拍錄影），並包含 1.0.0.72 蘑菇 4x4 全局配對與 DirectML GPU 加速升級。",
+                   "version":  "1.0.0.74",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.74/DZ5-1.0.0.74.zip",
+                   "sha256":  "B42A3E2110C944459BC976FF3ADBA7CD7938A0D2402D15E5628EE13FEAAF0D80",
+                   "notes":  "修復虛擬機小幫手連線端點全自動偵測：優先鎖定本機虛擬網卡網段（VMnet/vEthernet/Hyper-V/WSL，支援全部私網與 .2 IP），徹底避免雙機同區網時誤連另一台電腦的橋接虛擬機。",
                    "mandatory":  false
                }
 }
