@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.74",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.74/DZ5-1.0.0.74.zip",
-                   "sha256":  "B42A3E2110C944459BC976FF3ADBA7CD7938A0D2402D15E5628EE13FEAAF0D80",
-                   "notes":  "修復虛擬機小幫手連線端點全自動偵測：優先鎖定本機虛擬網卡網段（VMnet/vEthernet/Hyper-V/WSL，支援全部私網與 .2 IP），徹底避免雙機同區網時誤連另一台電腦的橋接虛擬機。",
+                   "version":  "1.0.0.75",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.75/DZ5-1.0.0.75.zip",
+                   "sha256":  "4BE499F71F1C49EC9221BF5F624420705FB895ABBF4F13FF53BC5F3A221D2300",
+                   "notes":  "統一 DZ5 錄影路徑分類至 錄影\\{手動錄影,文字,彩虹,蘑菇,滑塊}（含手動錄影、測謊自動錄影與蘑菇背景 4 輪分析預覽）。",
                    "mandatory":  false
                }
 }
