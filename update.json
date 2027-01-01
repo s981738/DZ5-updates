@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.76",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.76/DZ5-1.0.0.76.zip",
-                   "sha256":  "918CF4CAFEBB72174F8FC60296FFF21B93E8D9B4B2D60CABF51A2E4A94531651",
-                   "notes":  "強化全站按鈕物理下壓回饋感（2px 亮藍邊框＋頂側凹陷內陰影＋2px 下壓）與放開瞬間 160ms 點擊確認閃光，並套用於主控開始監控按鈕。",
+                   "version":  "1.0.0.77",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.77/DZ5-1.0.0.77.zip",
+                   "sha256":  "4A0615B1A3C951B6AA791675D03CA09CDD3943FE93DB0604A3DEBCA8DA5353AD",
+                   "notes":  "修正「同步登入態」等按鈕樣式漏套並加入全表單兜底，移除點擊後殘留的 Windows 白藍粗焦點框，改採俐落內陰影下壓與 5 階平滑漸隱點擊光暈。",
                    "mandatory":  false
                }
 }
