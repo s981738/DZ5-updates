@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.77",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.77/DZ5-1.0.0.77.zip",
-                   "sha256":  "4A0615B1A3C951B6AA791675D03CA09CDD3943FE93DB0604A3DEBCA8DA5353AD",
-                   "notes":  "修正「同步登入態」等按鈕樣式漏套並加入全表單兜底，移除點擊後殘留的 Windows 白藍粗焦點框，改採俐落內陰影下壓與 5 階平滑漸隱點擊光暈。",
+                   "version":  "1.0.0.78",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.78/DZ5-1.0.0.78.zip",
+                   "sha256":  "E0AD93AEF86CB2D1E779C20F329DBF3C8B8C5CB563F14CE06519D3334CE2ACB6",
+                   "notes":  "將主畫面按鈕改為「錄影資料夾」直開 DZ5\\錄影；全面優化兩段式 Ctrl+V 帳密貼上（按下瞬間零等待秒貼、免等放開 Ctrl、全視窗支援貼上後自動切換密碼）。",
                    "mandatory":  false
                }
 }
