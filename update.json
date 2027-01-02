@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.79",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.79/DZ5-1.0.0.79.zip",
-                   "sha256":  "E238A26C08041F89DACD2D31AACD71CC7DE46B6CA4C311C0148DD4EFDD911F99",
-                   "notes":  "不搶鍵最後救援補答（外部腳本超時且近 15 秒無測謊活動＋本機高信心一致才出手）、選角畫面連續 3 次單擊未進圖自動改雙擊並於 6 次上限暫停、漏題回報整合至 錄影\\漏題回報",
+                   "version":  "1.0.0.80",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.80/DZ5-1.0.0.80.zip",
+                   "sha256":  "392A037DCC0AD36483F7D850FA4D94DA743EB1A29BB1769ADF1CB9AB8DFED3BB",
+                   "notes":  "蘑菇追蹤大升級（dual23_sp16）：10+15 FPS 雙尺度集成、物理時間步幅速度縮放、3x3 次像素 CNN 質心精修與線性前後景權重 depth_weight=1.6，全量命中率由 60.4% 提升至 72.9%（30 FPS 達 87.5%、安全門 0 誤放行）",
                    "mandatory":  false
                }
 }
