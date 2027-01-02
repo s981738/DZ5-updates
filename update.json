@@ -3,10 +3,10 @@
     "packageType":  "zip",
     "mainExe":  "DZ5.exe",
     "stable":  {
-                   "version":  "1.0.0.81",
-                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.81/DZ5-1.0.0.81.zip",
-                   "sha256":  "8AC6BED9B029F70645589699448CE0642205C41709A4DEDF9C370FF14E5F8189",
-                   "notes":  "虛擬機自動冪等切換英文輸入法（DZ5VmHelper /ime/en + DZ5 看到文字／彩虹題框與送鍵前自動強制切英文，連外部腳本一併防中文注音吃字）；修正建立通用文字誤判記憶改掃錄影\\彩虹並保留歷史快取特徵",
+                   "version":  "1.0.0.82",
+                   "downloadUrl":  "https://github.com/s981738/DZ5-updates/releases/download/v1.0.0.82/DZ5-1.0.0.82.zip",
+                   "sha256":  "414F8B9D7F4A54FBCF7BAE71EE4EE2EF8B3F236EDB710C5D371B2EB22B25399B",
+                   "notes":  "新增虛擬機小幫手硬體掃描碼逐字輸入（DZ5VmHelper /type，SendInput KEYEVENTF_SCANCODE + 強制英文，解決 AppSandbox VNC 吃鍵或遊戲禁貼上問題）；新增「💬 測試聊天送字」測試按鈕支援小幫手與 VNC 雙通道實測",
                    "mandatory":  false
                }
 }
